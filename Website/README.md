@@ -2,7 +2,7 @@
 
 The website for BrailleGo!, an affordable, open-source Braille printer built by Hunt Robotics for WRO 2026 (Future Innovators).
 
-Live site: https://huntfelix.github.io/BrailleGoWebsite/
+Live site: https://huntfelix.github.io/BrailleGo/
 Build files and instructions: in the `Files/` folder (coming soon)
 
 ## What's in this repo
