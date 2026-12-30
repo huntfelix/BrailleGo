@@ -3,27 +3,25 @@
 The website for BrailleGo!, an affordable, open-source Braille printer built by Hunt Robotics for WRO 2026 (Future Innovators).
 
 Live site: https://huntfelix.github.io/BrailleGoWebsite/
-Build files and instructions: https://github.com/huntfelix/BrailleGoFiles
+Build files and instructions: in the `Files/` folder (coming soon)
 
-## Files
+## What's in this repo
 
-- `index.html` – the home page
-- `licence.html` – plain-English summary of the project's licences
-- `stories.html` – contributor stories page (stories come from `stories.json`)
-- `stories.json` – the published contributor stories
-- `style.css` – styles, using the Hunt Robotics colours (`#1A0033` purple, `#FF2700` red)
-- `script.js` – the animated Braille title, the Braille translator, the photo reel, and the stories list
-- `assets/img/` – photos from the project report
-- `assets/logos/` – logos
-- `assets/stories/` – photos for contributor stories
+- `docs/` – the website (GitHub Pages publishes this folder)
+  - `index.html` – the home page
+  - `stories.html` – contributor stories page (stories come from `stories.json`)
+  - `licence.html` – plain-English summary of the licences
+  - `style.css`, `script.js` – styles and scripts
+  - `assets/` – images, logos and story photos
+- `Files/` – the printer's build files (CAD, electronics, firmware, build guide)
 
 ## Publishing a contributor story
 
 Contributors can't post directly. They send a build report by email (the "Submit a build report" button on the Stories page emails both of us with a template). To publish one you've approved:
 
 1. Make sure they said **yes** to publishing in their email.
-2. Resize their photos to about 1200 px wide and upload them to `assets/stories/`, for example `assets/stories/2026-12-school-library-1.jpg`.
-3. Add an entry to `stories.json`. Stories are shown newest first, by `date`.
+2. Resize their photos to about 1200 px wide and upload them to `docs/assets/stories/`, for example `docs/assets/stories/2026-12-school-library-1.jpg`.
+3. Add an entry to `docs/stories.json`. Stories are shown newest first, by `date`.
 
 ```json
 [
@@ -50,18 +48,18 @@ Contributors can't post directly. They send a build report by email (the "Submit
 
 ## Publishing
 
-Settings → Pages → Source: "Deploy from a branch", Branch: `main`, folder `/ (root)`.
+Settings → Pages → Source: "Deploy from a branch", Branch: `main`, folder `/docs`.
 Every push to `main` updates the live site within a minute or two.
 
 ## Licence
 
-This repository holds the website only. The printer itself (hardware, firmware and build guide) is licensed in [BrailleGoFiles](https://github.com/huntfelix/BrailleGoFiles); see `licence.html` for a summary.
+The website (`docs/`) and the printer files (`Files/`) use different licences. See `docs/licence.html` for a plain-English summary, and `Files/README.md` for the printer files.
 
 | What | Licence |
 |------|---------|
-| Website code (`*.html`, `style.css`, `script.js`) | [MIT](LICENSE) |
-| Website text and project photos in `assets/img/` (except `team.jpg`) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| Website code (`docs/*.html`, `docs/style.css`, `docs/script.js`) | [MIT](LICENSE) |
+| Website text and project photos in `docs/assets/img/` (except `team.jpg`) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
 
-**Not covered by either licence:** the Hunt Robotics, WRO, STEMpura and RNIB logos in `assets/logos/`, the BrailleGo! and Hunt Robotics names, the quotes in "What people say", and the team photo (`assets/img/team.jpg`). They belong to their respective owners.
+**Not covered by either licence:** the Hunt Robotics, WRO, STEMpura and RNIB logos in `docs/assets/logos/`, the BrailleGo! and Hunt Robotics names, the quotes in "What people say", and the team photo (`docs/assets/img/team.jpg`). They belong to their respective owners.
 
 Copyright © 2026 Tom Hunt and Felix Hunt (Hunt Robotics).
