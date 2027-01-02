@@ -46,7 +46,7 @@
               <button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-team">Team<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
               <ul class="dd-list" id="dd-team">
                 <li><a href="index.html#team">Meet Hunt Robotics</a></li>
-                <li><a href="stories.html#contact">Contact</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
                 <li><a href="index.html#zagreb">Partners</a></li>
               </ul>
             </li>
@@ -66,13 +66,13 @@
       </div>
     </section>
 
-    <!-- Submit / contact -->
-    <section class="section section-tint" id="contact" aria-labelledby="submit-h">
+    <!-- Submit a build report -->
+    <section class="section section-tint" id="submit" aria-labelledby="submit-h">
       <div class="wrap">
         <div class="submit-panel">
           <div class="submit-text">
             <h2 id="submit-h">Submit a build report</h2>
-            <p>Built or modified a BrailleGo!? Send us a build report and we’ll publish the best ones here, with credit to you. You can also use this form for any other questions.</p>
+            <p>Built or modified a BrailleGo!? Send us a build report and we’ll publish the best ones here, with credit to you.</p>
             <div class="submit-checklist">
               <h3>What to include</h3>
               <ul class="ticks">
@@ -85,20 +85,11 @@
 
           <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
             <input type="hidden" name="access_key" value="0fc04e08-48eb-40e9-aa97-95db944f477d">
-            <input type="hidden" name="subject" value="BrailleGo! website: new message">
+            <input type="hidden" name="subject" value="BrailleGo! build report">
             <input type="hidden" name="from_name" value="BrailleGo! website">
             <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-            <div class="field">
-              <label for="cf-type">What’s it about?</label>
-              <select id="cf-type" name="Type">
-                <option>Build report</option>
-                <option>Question</option>
-                <option>School, library or charity</option>
-                <option>Press or partnership</option>
-                <option>Something else</option>
-              </select>
-            </div>
+            <input type="hidden" name="Type" value="Build report">
             <div class="field-row">
               <div class="field">
                 <label for="cf-name">Name</label>
@@ -115,13 +106,13 @@
             </div>
             <div class="field">
               <label for="cf-message">Message</label>
-              <textarea id="cf-message" name="message" rows="6" required placeholder="Your list of changes, links to photos, or your question"></textarea>
+              <textarea id="cf-message" name="message" rows="6" required placeholder="Your list of changes and links to photos of your build"></textarea>
             </div>
             <label class="check">
               <input type="checkbox" name="Permission to publish" value="Yes">
               <span>You may publish my build report and photos on this site, with credit to me.</span>
             </label>
-            <button class="btn btn-primary btn-large" type="submit">Send</button>
+            <button class="btn btn-primary btn-large" type="submit">Send build report</button>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -139,7 +130,7 @@
         <div class="story-empty" id="story-empty" hidden>
           <h3>No stories yet</h3>
           <p>BrailleGo! has only just been released, so there’s nothing here yet. If you build one, yours could be the first story we publish.</p>
-          <a class="btn btn-outline" href="#contact">Submit a build report</a>
+          <a class="btn btn-outline" href="#submit">Submit a build report</a>
         </div>
         <noscript><p>Turn on JavaScript to see contributor stories.</p></noscript>
       </div>
@@ -177,7 +168,7 @@
           <h2>Team</h2>
           <ul>
             <li><a href="index.html#team">Meet Hunt Robotics</a></li>
-            <li><a href="stories.html#contact">Contact</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
             <li><a href="index.html#zagreb">Partners</a></li>
           </ul>
         </div>

@@ -220,7 +220,7 @@ function makeCell(ch, delayFor) {
   if (!keyField || keyField.value === 'WEB3FORMS_ACCESS_KEY') {
     form.querySelectorAll('input, select, textarea, button').forEach(function (el) { el.disabled = true; });
     form.classList.add('is-off');
-    say('This form is being set up and will be working soon. Until then, you can message Felix or Tom on LinkedIn.');
+    say('This form is being set up and will be working soon. ');
     var li = document.createElement('p');
     li.className = 'form-off-links';
     li.innerHTML = '<a href="https://www.linkedin.com/in/felix-hunt-b60a7a413/" rel="noopener">Felix on LinkedIn</a> · <a href="https://www.linkedin.com/in/tom-hunt-54a1a3300/" rel="noopener">Tom on LinkedIn</a>';
@@ -253,7 +253,7 @@ function makeCell(ch, delayFor) {
     fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok && d.success !== false, d: d }; }); })
       .then(function (res) {
-        if (res.ok) { form.reset(); say('Sent. Thanks, we’ll be in touch soon.', 'ok'); }
+        if (res.ok) { form.reset(); say('Build report sent. Thanks, we’ll be in touch soon.', 'ok'); }
         else { say('Your message wasn’t sent. Check your details and try again.', 'err'); }
       })
       .catch(function () { say('Your message wasn’t sent because there’s no connection. Try again in a moment.', 'err'); })
