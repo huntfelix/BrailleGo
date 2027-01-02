@@ -3,9 +3,10 @@
 ## Circuit board (PCB)
 
 - `BrailleGo-PCB-Gerbers.zip` – Gerber and drill files, ready to upload to a PCB manufacturer such as JLCPCB or PCBWay
-- `Gerbers/` – the same files unzipped, so you can view them individually
 
 The board is two-layer and was designed in KiCad.
+
+The zip contains:
 
 | File | Layer |
 |------|-------|
